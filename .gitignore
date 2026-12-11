@@ -1,0 +1,10 @@
+# Compiled files
+*.o
+img
+
+# Generated images
+output/*
+
+# Editor temporary files
+*.swp
+*~
